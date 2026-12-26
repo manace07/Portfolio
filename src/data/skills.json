@@ -15,9 +15,17 @@
     "title": "C#",
     "imageSrc": "skills/csharp.png"
   },
+  { 
+    "title": "COBOL",
+    "imageSrc": "skills/cobol.png"
+  },
   {
     "title": "CSS",
     "imageSrc": "skills/css.png"
+  },
+  { 
+    "title": "DB2 SQL",
+    "imageSrc": "skills/db2.png"
   },
   {
     "title": "Figma",

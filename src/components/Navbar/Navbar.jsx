@@ -13,16 +13,15 @@ export const Navbar = () => {
         Portfolio
       </a>
       <div className={styles.menu}>
-        <img
+        <button
+          type="button"
           className={styles.menuBtn}
-          src={
-            menuOpen
-              ? getImageUrl("nav/closeIcon.png")
-              : getImageUrl("nav/menuIcon.png")
-          }
-          alt="menu-button"
+          aria-label="Menu"
+          aria-expanded={menuOpen}
           onClick={() => setMenuOpen(!menuOpen)}
-        />
+        >
+          <img src={getImageUrl(menuOpen ? "nav/closeIcon.png" : "nav/menuIcon.png")} alt="" />
+        </button>
         <ul
           className={`${styles.menuItems} ${menuOpen ? styles.menuOpen : ""}`}
           onClick={() => setMenuOpen(false)}
