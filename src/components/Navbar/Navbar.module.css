@@ -64,6 +64,8 @@
   .menuBtn {
     display: block;
     cursor: pointer;
+    background: none;
+    border: 0;
   }
 
   .menuItems {

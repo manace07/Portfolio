@@ -1,29 +1,52 @@
 [
   {
-    "role": "Software Engineer",
-    "organisation": "Google",
-    "startDate": "Sept, 2022",
-    "endDate": "Present",
-    "experiences": ["Worked on Google Maps", "Reduced load times by 50%"],
-    "imageSrc": "history/google.png"
-  },
-  {
-    "role": "UI Designer",
-    "organisation": "Mirosoft",
-    "startDate": "Aug, 2021",
-    "endDate": "Aug, 2022",
-    "experiences": ["Worked on Windows 11", "Designed the control panel"],
-    "imageSrc": "history/microsoft.png"
-  },
-  {
-    "role": "SWE Intern",
-    "organisation": "Netflix",
-    "startDate": "Apr, 2020",
-    "endDate": "Jun, 2020",
+    "role": "Associate Software Engineer",
+    "organisation": "Accenture",
+    "startDate": "Nov 2024",
+    "endDate": "Sept 2026",
     "experiences": [
-      "Worked on component library",
-      "Helped create UI components"
-    ],
-    "imageSrc": "history/netflix.png"
+      "Enhanced and debugged IBM i (AS/400) programs to enable seamless cross-environment deployments.",
+      "Tracked ASP deployment activities and resolved compilation issues to prevent deployment errors."
+    ]
+  },
+  {
+    "role": "DB2 Upskilling (Trainee)",
+    "organisation": "Accenture",
+    "startDate": "Feb 2025",
+    "endDate": "",
+    "experiences": [
+      "Embedded optimized DB2 SQL queries within applications to streamline data processing and automated reporting."
+    ]
+  },
+  {
+    "role": "COBOL Bootcamp (Trainee)",
+    "organisation": "Accenture",
+    "startDate": "Dec 2024",
+    "endDate": "Jan 2025",
+    "experiences": [
+      "Designed and executed JCL jobs to organize and sort large datasets, producing accurate output files for system processing.",
+      "Developed structured COBOL programs to streamline input data processing.",
+      "Managed and updated database records to maintain high standards of data accuracy and system integrity."
+    ]
+  },
+  {
+    "role": "IT Full Stack Developer Assistant (OJT)",
+    "organisation": "USHER Technologies Inc.",
+    "startDate": "April 2024",
+    "endDate": "July 2024",
+    "experiences": [
+      "Developed responsive web interfaces using React.js and Tailwind CSS, alongside mobile interfaces using Ionic, to deliver intuitive user experiences.",
+      "Architected and integrated backend services with Node.js and PostgreSQL, validating endpoints using Postman to ensure reliable API functionality.",
+      "Designed interactive UI/UX prototypes and wireframes in Figma to align application layouts with user requirements."
+    ]
+  },
+  {
+    "role": "Web Developer (OJT)",
+    "organisation": "Qadra Studio",
+    "startDate": "Dec 2023",
+    "endDate": "March 2024",
+    "experiences": [
+      "Built and customized websites using WordPress, Bricks Builder, and Slider Revolution to enhance client web presence."
+    ]
   }
 ]
